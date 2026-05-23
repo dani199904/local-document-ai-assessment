@@ -1,0 +1,60 @@
+{
+  "invoice_1.txt": {
+    "class": "Invoice",
+    "invoice_number": "INV-2025-0042",
+    "date": "January 15, 2025",
+    "company": "ACME Corp",
+    "total_amount": 4860.0
+  },
+  "invoice_2.txt": {
+    "class": "Invoice",
+    "invoice_number": "HWS-0891",
+    "date": "2025-03-01",
+    "company": "Horizon Web Services LLC",
+    "total_amount": 340.2
+  },
+  "invoice_3.txt": {
+    "class": "Invoice",
+    "invoice_number": "FD-2025-007",
+    "date": "2025-02-14",
+    "company": "FreelanceDesign Studio",
+    "total_amount": 1750.0
+  },
+  "other_1.txt": {
+    "class": "Other"
+  },
+  "other_2.txt": {
+    "class": "Other"
+  },
+  "resume_1.txt": {
+    "class": "Resume",
+    "name": "Sarah Johnson",
+    "email": "sarah.johnson@email.com",
+    "phone": "+1 (415) 555-7890",
+    "experience_years": 7
+  },
+  "resume_2.txt": {
+    "class": "Resume",
+    "name": "Michael Adeyemi",
+    "email": "m.adeyemi@protonmail.com",
+    "phone": "+44 7700 900123",
+    "experience_years": 3
+  },
+  "unclassifiable_1.txt": {
+    "class": "Unclassifiable"
+  },
+  "utility_bill_1.txt": {
+    "class": "Utility Bill",
+    "account_number": "CPW-887-441-002",
+    "date": "February 3, 2025",
+    "usage_kwh": 412.0,
+    "amount_due": 75.04
+  },
+  "utility_bill_2.txt": {
+    "class": "Utility Bill",
+    "account_number": "MEU-334-771-009",
+    "date": "March 3, 2025",
+    "usage_kwh": 577.0,
+    "amount_due": 103.27
+  }
+}

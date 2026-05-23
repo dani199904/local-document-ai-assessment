@@ -1,0 +1,34 @@
+Sarah Johnson
+sarah.johnson@email.com | +1 (415) 555-7890
+LinkedIn: linkedin.com/in/sarahjohnson | GitHub: github.com/sarahj
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 7 years of professional experience building
+scalable web applications and distributed systems. Specialising in Python,
+cloud infrastructure, and machine learning pipelines.
+
+WORK EXPERIENCE
+
+Senior Software Engineer — DataStream Inc., San Francisco, CA
+2021 – Present
+- Led redesign of real-time data ingestion pipeline handling 2M events/day
+- Mentored team of 4 junior engineers
+
+Software Engineer — StartupXYZ, Remote
+2018 – 2021
+- Built RESTful APIs using Django and FastAPI
+- Deployed microservices on AWS ECS with Terraform
+
+Junior Developer — WebAgency Co., New York, NY
+2017 – 2018
+- Developed front-end components in React
+- Maintained PostgreSQL databases
+
+EDUCATION
+B.Sc. Computer Science — University of California, Berkeley — 2017
+
+SKILLS
+Python, Django, FastAPI, React, PostgreSQL, Redis, AWS, Docker, Terraform
+
+CERTIFICATIONS
+AWS Certified Solutions Architect – Associate (2022)

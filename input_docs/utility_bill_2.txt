@@ -1,0 +1,30 @@
+METRO ELECTRIC UTILITY
+Customer Care: 1-800-638-2100
+www.metroelectric.example.com
+
+ELECTRICITY BILL
+
+Account Number: MEU-334-771-009
+Customer Name: Omar Khalil
+Service Address: 45 Pinewood Road, Dallas, TX 75201
+Billing Period: February 1, 2025 – February 28, 2025
+Bill Date: March 3, 2025
+Due Date: March 24, 2025
+
+METER READING SUMMARY
+Meter ID: MTR-88821
+Previous Reading (Jan 31):  22,104 kWh
+Current Reading  (Feb 28):  22,681 kWh
+Usage This Period:             577 kWh
+
+CHARGES
+Energy Charge (577 kWh × $0.1289):        $74.38
+Distribution Charge:                        $13.75
+Transmission Charge:                         $6.20
+Fuel Adjustment:                             $3.10
+State Tax (6%):                              $5.84
+
+Total Amount Due:                          $103.27
+
+Payment due by March 24, 2025.
+Auto-pay enrolled — no action needed.

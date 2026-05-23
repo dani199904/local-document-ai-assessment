@@ -1,0 +1,26 @@
+ACME Corporation
+123 Business Street, New York, NY 10001
+Phone: (555) 100-2000 | Email: billing@acmecorp.com
+
+INVOICE
+
+Invoice Number: INV-2025-0042
+Invoice Date: January 15, 2025
+Due Date: February 15, 2025
+
+Bill To:
+GlobalTech Solutions
+456 Enterprise Ave, San Francisco, CA 94102
+
+Description                         Qty    Unit Price    Amount
+-------------------------------------------------------------------
+Software License (Annual)            1      $2,500.00    $2,500.00
+Implementation Services             10 hrs   $150.00    $1,500.00
+Support Package (Q1)                 1        $500.00      $500.00
+-------------------------------------------------------------------
+                                              Subtotal:  $4,500.00
+                                              Tax (8%):    $360.00
+                                          Total Amount:  $4,860.00
+
+Payment Terms: Net 30
+Please remit payment to: ACME Corporation

@@ -1,0 +1,24 @@
+Non-Disclosure Agreement (NDA)
+
+This Non-Disclosure Agreement is entered into as of March 1, 2025,
+between Alpha Innovations Inc. ("Disclosing Party") and Beta Consulting LLC
+("Receiving Party").
+
+1. CONFIDENTIAL INFORMATION
+The Receiving Party agrees to keep confidential all proprietary
+information, trade secrets, technical data, and business plans shared
+by the Disclosing Party.
+
+2. OBLIGATIONS
+The Receiving Party shall: (a) protect the information with the same
+degree of care it uses for its own confidential information; (b) not
+disclose the information to third parties without prior written consent.
+
+3. TERM
+This agreement shall remain in effect for three (3) years from the date
+of signing.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.
+
+Alpha Innovations Inc. ___________________  Date: ___________
+Beta Consulting LLC   ___________________  Date: ___________

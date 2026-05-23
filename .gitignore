@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+
+# Conda
+.conda/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit runtime folders
+ui_uploads/
+ui_output/
+ui_index/
+
+# Optional generated test indexes
+output/search_index/
+output/test_search_index/
+
+# Large model/cache folders
+models/
+.cache/

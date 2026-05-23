@@ -1,0 +1,23 @@
+Meeting Minutes — Q1 Planning Session
+Date: January 10, 2025
+Attendees: Alice (CEO), Bob (CTO), Carol (CFO), David (Head of Sales)
+
+1. Review of Q4 2024 performance
+   - Revenue exceeded target by 12%
+   - Customer acquisition cost reduced by 8%
+
+2. Q1 2025 objectives
+   - Launch new product line by March 31
+   - Expand into two new markets (APAC, MENA)
+   - Hire 15 engineers and 5 salespeople
+
+3. Budget allocation approved for the following:
+   - R&D: $500,000
+   - Marketing: $200,000
+   - Operations: $150,000
+
+4. Next meeting: February 7, 2025
+
+Action items:
+- Bob: submit revised tech roadmap by Jan 20
+- David: finalize partnership agreements by Jan 31

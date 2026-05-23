@@ -1,0 +1,16 @@
+# ── PDF extraction ─────────────────────────────────────────────────────────────
+pdfminer.six>=20221105
+
+# ── Embeddings ─────────────────────────────────────────────────────────────────
+sentence-transformers>=2.7.0
+torch>=2.0.0              # CPU build is fine; GPU supported automatically
+
+# ── Vector search ──────────────────────────────────────────────────────────────
+faiss-cpu>=1.7.4          # pure-CPU; swap for faiss-gpu if you have CUDA
+
+# ── Numeric / ML utilities ─────────────────────────────────────────────────────
+numpy>=1.24.0
+scikit-learn>=1.3.0       # TF-IDF offline fallback for semantic search
+
+# ── Optional UI ────────────────────────────────────────────────────────────────
+streamlit>=1.35.0         # optional — only needed to run app.py

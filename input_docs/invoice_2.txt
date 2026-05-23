@@ -1,0 +1,22 @@
+Horizon Web Services LLC
+789 Cloud Lane, Austin, TX 78701
+
+Invoice No: HWS-0891
+Date: 2025-03-01
+Payment Due: 2025-03-31
+
+Purchase Order: PO-4421
+
+Client: Bright Future NGO
+Item: Web Hosting + CDN (Annual Plan)
+
+Quantity  Description              Unit Price   Total
+1         Premium Hosting Plan      $299.00     $299.00
+1         SSL Certificate           $49.00       $49.00
+2         Domain Registration       $15.00       $30.00
+
+                          Subtotal:              $378.00
+                          Discount (10%):        -$37.80
+                          Grand Total:           $340.20
+
+Payment method: Bank transfer or PayPal

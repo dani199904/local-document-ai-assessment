@@ -1,0 +1,28 @@
+Michael Adeyemi
+m.adeyemi@protonmail.com | +44 7700 900123
+
+Curriculum Vitae
+
+OBJECTIVE
+Results-driven data analyst with 3 years of experience in business intelligence,
+seeking a senior analytics role in a data-first organisation.
+
+EMPLOYMENT HISTORY
+
+Data Analyst — RetailMetrics Ltd, London, UK   (2022 – Present)
+- Built Power BI dashboards tracking £50M revenue portfolio
+- Automated weekly reporting, saving 8 hours per week
+
+Junior Analyst — FinServe Group, Manchester, UK   (2020 – 2022)
+- Produced monthly board packs for C-suite stakeholders
+- Performed SQL-based cohort analysis on customer data
+
+EDUCATION
+MSc Data Science — University of Manchester — 2020
+BA Economics — University of Leeds — 2019
+
+SKILLS
+Python (Pandas, NumPy), SQL, Power BI, Tableau, Excel, R
+
+REFERENCES
+Available on request.
